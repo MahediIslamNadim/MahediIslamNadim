@@ -1,97 +1,33 @@
-<div align="center">
+# Mahedi Islam Nadim
 
-<a href="https://github.com/MahediIslamNadim">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:1a1e2e,100:0a0e1a&height=200&section=header&text=Mahedi%20Islam%20Nadim&fontSize=40&fontColor=4D9FFF&fontAlignY=35&desc=Web%20Security%20Learner%20%7C%20Developer&descSize=16&descAlignY=55&animation=twinkling" width="100%"/>
-</a>
+**Cybersecurity & Autonomous AI Systems Builder · Embedded / Drone Engineer · Open-Source Educator**  
+📍 Bangladesh
 
-</div>
-
-<div align="center">
-
-[![GitHub followers](https://img.shields.io/github/followers/MahediIslamNadim?style=for-the-badge&logo=github&color=4D9FFF&labelColor=0a0e1a&label=Followers)](https://github.com/MahediIslamNadim?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/MahediIslamNadim?style=for-the-badge&logo=github&color=ffb547&labelColor=0a0e1a&label=Stars)](https://github.com/MahediIslamNadim)
-![Profile views](https://komarev.com/ghpvc/?username=MahediIslamNadim&style=for-the-badge&color=00e5a0&label=Views)
-
-</div>
+Building practical, end-to-end systems across **autonomous defensive cybersecurity**, **AI agents**, **embedded flight controllers**, and **accessible Bengali-first STEM education**.
 
 ---
 
-## About Me
+## Featured Projects
 
-- **Name:** Mahedi Islam Nadim
-- **Location:** Sylhet, Bangladesh
-- **Study:** Computer Science & Technology (CST) — Diploma
-- **Focus:** Web security, ethical hacking, embedded systems
-
-Learning by building. Interested in security, IoT, and software development.
-
----
-
-## Projects
-
-<div align="center">
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| **Circuit AI** | AI-assisted hardware design tool | `Python` |
-| **QRManager** | QR-based restaurant ordering system | `TypeScript` `PLpgSQL` |
-| **AI Research Tool** | Multi-step agentic search with SSE streaming | `TypeScript` |
-| **ESP32 Flight Controller** | Flight controller firmware for ESP32 | `C++` `C` |
-| **Drone Flight Controller** | Flight controller with ground station GUI | `C++` `Python` |
-| **Ground Station GUI** | ESP8266 flight controller GUI with MAVLink telemetry | `Python` `C++` |
-| **ReconTools** | Recon toolkit for ethical hacking & bug bounty | `Python` `Shell` |
-| **Smart Home** | Arduino-based energy-saving home automation | `HTML` `C++` |
-| **SylAir Recon** | Automated intelligence reconnaissance tool | `Python` |
-
-</div>
+| Project | Domain | Summary |
+| :--- | :--- | :--- |
+| **[Zero-to-PhD+ Polymath Curriculum (`Part-00`–`Part-19`)](https://github.com/MahediIslamNadim/Part-00-Master-Index)** | Open-Source Education | 20-repository structured curriculum covering literacy, logic, core science, electronics, PCB, engines, robotics, drones, programming, OS, networking, security, and AI from first principles. |
+| **[`cyber-audit-agent`](https://github.com/MahediIslamNadim/cyber-audit-agent)** | Defensive Cybersecurity / AI | Autonomous multi-agent cybersecurity auditing and SOC platform with continuous monitoring, LLM routing, auto-patching, and a FastAPI web dashboard. |
+| **[`drone-flight-controller`](https://github.com/MahediIslamNadim/drone-flight-controller)** & **[`ground-station-gui`](https://github.com/MahediIslamNadim/ground-station-gui)** | Drones & Embedded | Custom ESP8266/ESP32 flight controller firmware (C++ / PlatformIO) paired with a Python MAVLink ground station GUI and sensor calibration suite. |
+| **[`AI-Research-Tool`](https://github.com/MahediIslamNadim/AI-Research-Tool)** | Applied AI | Multi-step agentic search and verification platform with SSE streaming built in TypeScript. |
+| **[`QRManager`](https://github.com/MahediIslamNadim/QRManager)** & **[`PriyoBox`](https://github.com/MahediIslamNadim/PriyoBox)** | Full-Stack Web | Production web applications built with TypeScript, React/Vite, Tailwind CSS, and Supabase. |
 
 ---
 
-## Languages & Tools
+## Core Stack
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
-</div>
+- **Languages:** Python, C++, TypeScript, JavaScript, SQL, Bash
+- **AI & Security:** FastAPI, Multi-Agent Systems, LLM Routing, Offensive/Defensive Web Security, Reconnaissance Automation, Linux / VPS Administration
+- **Hardware & Embedded:** ESP32, ESP8266, Arduino, MPU6050, PlatformIO, KiCad PCB Design, MAVLink
+- **Web & Tooling:** React, Vite, Tailwind CSS, Supabase, Git, Nginx, systemd
 
 ---
 
-## GitHub Stats
+## Open-Source Curriculum Index
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MahediIslamNadim&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0a0e1a&title_color=4d9fff&icon_color=00e5a0&text_color=e8eaf6"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahediIslamNadim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0e1a&title_color=4d9fff&text_color=e8eaf6"/>
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-MahediIslamNadim-181717?style=for-the-badge&logo=github)](https://github.com/MahediIslamNadim)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:1a1e2e,100:0a0e1a&height=100&section=footer" width="100%"/>
-
-</div>
+Explore the full 20-part roadmap starting at **[`Part-00-Master-Index`](https://github.com/MahediIslamNadim/Part-00-Master-Index)** — designed for self-learners building real-world engineering intuition from zero.
